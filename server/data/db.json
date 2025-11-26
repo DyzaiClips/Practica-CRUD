@@ -1,0 +1,50 @@
+{
+    "books": [
+        { "id": 1, "title": "Clean Code", "authorId": 1, "genreId": 6, "valoration": 4.8, "isbn": "9780132350884", "description": "A Handbook of Agile Software Craftsmanship.", "cover": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg"},
+        { "id": 2, "title": "Clean Architecture", "authorId": 1, "genreId": 6, "valoration": 4.6, "isbn": "9780134494166", "description": "A Guide to Software Structure and Design.", "cover": "https://covers.openlibrary.org/b/isbn/9780134494166-L.jpg"},
+        { "id": 3, "title": "Code Complete", "authorId": 2, "genreId": 6, "valoration": 4.9, "isbn": "9780735619678", "description": "A Practical Handbook of Software Construction.", "cover": "https://covers.openlibrary.org/b/isbn/9780735619678-L.jpg"},
+        { "id": 4, "title": "The Pragmatic Programmer", "authorId": 3, "genreId": 7, "valoration": 4.9, "isbn": "9780135957059", "description": "Your Journey to Mastery in Software Development.", "cover": "https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg"},
+        { "id": 5, "title": "Pragmatic Thinking and Learning", "authorId": 3, "genreId": 7, "valoration": 4.7, "isbn": "9780979775903", "description": "Refine Your Mindset for Better Problem Solving.", "cover": "https://covers.openlibrary.org/b/isbn/9780979775903-L.jpg" },
+        { "id": 6, "title": "Structure and Interpretation of Computer Programs", "authorId": 4, "genreId": 7, "valoration": 4.8, "isbn": "9780262510875", "description": "Fundamental Concepts in Computer Programming.", "cover": "https://covers.openlibrary.org/b/isbn/9780262510875-L.jpg" },
+        { "id": 7, "title": "Designing Data-Intensive Applications", "authorId": 5, "genreId": 8, "valoration": 4.9, "isbn": "9781449373320", "description": "The Big Ideas Behind Reliable, Scalable Systems.", "cover": "https://covers.openlibrary.org/b/isbn/9781449373320-L.jpg" },
+        { "id": 8, "title": "RESTful Web APIs", "authorId": 6, "genreId": 8, "valoration": 4.5, "isbn": "9781449358068", "description": "Designing APIs with REST Principles.", "cover": "https://covers.openlibrary.org/b/isbn/9781449358068-L.jpg" },
+        { "id": 9, "title": "Building Microservices", "authorId": 7, "genreId": 8, "valoration": 4.6, "isbn": "9781491950357", "description": "Designing Fine-Grained Systems.", "cover": "https://covers.openlibrary.org/b/isbn/9781491950357-L.jpg" },
+        { "id": 10, "title": "Don't Make Me Think", "authorId": 8, "genreId": 9, "valoration": 4.7, "isbn": "9780321965516", "description": "A Common Sense Approach to Web Usability.", "cover": "https://covers.openlibrary.org/b/isbn/9780321965516-L.jpg" },
+        { "id": 11, "title": "Refactoring UI", "authorId": 9, "genreId": 9, "valoration": 4.8, "isbn": "9781735075153", "description": "The Book About Making Interfaces Look Good.", "cover": "https://covers.openlibrary.org/b/isbn/9781735075153-L.jpg" },
+        { "id": 12, "title": "Designing Interfaces", "authorId": 10, "genreId": 9, "valoration": 4.5, "isbn": "9781449379703", "description": "Patterns for Effective Interaction Design.", "cover": "https://covers.openlibrary.org/b/isbn/9781449379703-L.jpg" },
+        { "id": 13, "title": "JavaScript: The Good Parts", "authorId": 11, "genreId": 10, "valoration": 4.6, "isbn": "9780596517748", "description": "Unearth the Best Features of JavaScript.", "cover": "https://covers.openlibrary.org/b/isbn/9780596517748-L.jpg" },
+        { "id": 14, "title": "You Don't Know JS", "authorId": 12, "genreId": 10, "valoration": 4.8, "isbn": "9781491904244", "description": "A Deep Dive into JavaScript Core Mechanisms.", "cover": "https://covers.openlibrary.org/b/isbn/9781491904244-L.jpg" },
+        { "id": 15, "title": "Eloquent JavaScript", "authorId": 13, "genreId": 10, "valoration": 4.5, "isbn": "9781593279509", "description": "A Modern Introduction to Programming.", "cover": "https://covers.openlibrary.org/b/isbn/9781593279509-L.jpg" },
+        { "id": 16, "title": "Design Patterns: Elements of Reusable OO Software", "authorId": 14, "genreId": 11, "valoration": 4.8, "isbn": "9780201633610", "description": "Classic Patterns for Object-Oriented Design.", "cover": "https://covers.openlibrary.org/b/isbn/9780201633610-L.jpg" },
+        { "id": 17, "title": "Refactoring", "authorId": 15, "genreId": 11, "valoration": 4.7, "isbn": "9780201485677", "description": "Improving the Design of Existing Code.", "cover": "https://covers.openlibrary.org/b/isbn/9780201485677-L.jpg" },
+        { "id": 18, "title": "Patterns of Enterprise Application Architecture", "authorId": 15, "genreId": 11, "valoration": 4.6, "isbn": "9780321127426", "description": "Comprehensive Patterns for Enterprise Systems.", "cover": "https://covers.openlibrary.org/b/isbn/9780321127426-L.jpg" }
+    ],  
+    "authors": [
+        { "id": 1, "name": "Robert C. Martin" },
+        { "id": 2, "name": "Steve McConnell" },
+        { "id": 3, "name": "Andrew Hunt & David Thomas" },
+        { "id": 4, "name": "Harold Abelson & Gerald Sussman" },
+        { "id": 5, "name": "Martin Kleppmann" },
+        { "id": 6, "name": "Leonard Richardson" },
+        { "id": 7, "name": "Sam Newman" },
+        { "id": 8, "name": "Steve Krug" },
+        { "id": 9, "name": "Adam Wathan & Steve Schoger" },
+        { "id": 10, "name": "Jenifer Tidwell" },
+        { "id": 11, "name": "Douglas Crockford" },
+        { "id": 12, "name": "Kyle Simpson" },
+        { "id": 13, "name": "Marijn Haverbeke" },
+        { "id": 14, "name": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides" },
+        { "id": 15, "name": "Martin Fowler" }
+    ],
+    "genres": [
+        { "id": 6, "name": "Computer Science" },
+        { "id": 7, "name": "Programming" },
+        { "id": 8, "name": "Backend" },
+        { "id": 9, "name": "Frontend" },
+        { "id": 10, "name": "JavaScript" },
+        { "id": 11, "name": "Patterns and Architecture" }
+    ],
+    "users": [
+    ]
+  }
+  
