@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gèneres - Cataleg</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Llistat de Gèneres</h1>
+        <nav>
+            <a href="index.html">Inici</a>
+            <a href="llibres.html">Llibres</a>
+            <a href="autors.html">Autors</a>
+            <a href="login.html" id="enllacLogin">Login</a>
+            <button id="botoLogout" style="display:none;">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Afegir Gènere</h2>
+            <form id="formulariGenere">
+                <input type="hidden" id="genereId">
+                <input type="text" id="nomGenere" required>
+                <button type="submit" id="botoGenere">Afegir</button>
+            </form>
+
+        </section>
+
+        <section id="llistaGeneres">
+        </section>
+    </main>
+
+    <script type="module" src="/src/app.js"></script>
+    <script type="module" src="/src/generes.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Autors - Catàleg</title>
+    <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Llistat d'Autors</h1>
+        <nav>
+            <a href="/index.html">Inici</a>
+            <a href="/llibres.html">Llibres</a>
+            <a href="/generes.html">Gèneres</a>
+            <a href="/login.html" id="enllacLogin">Login</a>
+            <button id="botoLogout" style="display: none">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Afegir Autor</h2>
+            <form id="formulariAutor">
+                <input type="hidden" id="autorId" />
+                <input type="text" id="nomAutor" required />
+                <button type="submit" id="botoAutor">Afegir</button>
+            </form>
+        </section>
+
+        <section id="llistaAutors"></section>
+    </main>
+
+    <script type="module" src="/src/app.js"></script>
+    <script type="module" src="/src/autors.js"></script>
+</body>
+
+</html>

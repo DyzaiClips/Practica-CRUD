@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Llibres - Cataleg</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Llistat de Llibres</h1>
+        <nav>
+            <a href="index.html">Inici</a>
+            <a href="autors.html">Autors</a>
+            <a href="generes.html">Gèneres</a>
+            <a href="login.html" id="enllacLogin">Login</a>
+            <button id="botoLogout" style="display:none;">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Filtrar llibres</h2>
+            <input type="text" id="filtreTitol" placeholder="Filtrar per títol">
+            <button id="aplicarFiltre">Aplicar filtre</button>
+        </section>
+        <section id="seccioFormulari">
+            <h2>Afegir / Editar Llibre</h2>
+            <form id="formulariLlibre">
+                <input type="hidden" id="llibreId">
+                <input type="text" id="titol" placeholder="Títol" required>
+                <select id="autor"></select>
+                <select id="genere"></select>
+                <input type="number" id="valoracio" step="0.01" min="0" max="10" placeholder="Valoració">
+                <input type="text" id="isbn" placeholder="ISBN" required>
+                <input type="text" id="portada" placeholder="URL portada">
+                <textarea id="descripcio" placeholder="Descripció"></textarea>
+                <button type="submit" id="botoLlibre">Afegir</button>
+            </form>
+        </section>
+        <section id="llistaLlibres">
+
+        </section>
+    </main>
+
+    <script type="module" src="/src/app.js"></script>
+    <script type="module" src="/src/llibres.js"></script>
+</body>
+
+</html>
